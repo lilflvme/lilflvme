@@ -4,8 +4,7 @@
 
 - 🏦 Business Analyst at VietinBank
 - 💻 Ex Full-stack Developer
-- 💳 Working on Banking, Merchant Acquiring, POS & SoftPOS Solutions
-- 🤖 Exploring AI-powered Products and Automation
+- 💳 Working on Banking
 - ⚽ Football lover
 
 <br>
